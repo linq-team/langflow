@@ -8,7 +8,7 @@
   "overrides": {
     "tar": "^7.5.21",
     "tar-fs": "^2.1.4",
-    "glob": "^14.0.3",
+    "glob": "^14.0.9",
     "test-exclude": "^7.0.0",
     "picomatch": "^4.0.4",
     "ip-address": "^10.7.6",
